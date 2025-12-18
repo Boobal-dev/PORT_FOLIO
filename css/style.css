@@ -1,0 +1,98 @@
+:root{
+  --bg0:#0b1020;
+  --bg1:#0f1630;
+  --text:#e8ecff;
+  --muted:rgba(232,236,255,.72);
+  --brand0:#7c3aed;
+  --brand1:#22c55e;
+  --card:rgba(255,255,255,.06);
+  --stroke:rgba(255,255,255,.12);
+}
+
+html{scroll-behavior:smooth;}
+
+body{
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  background:
+    radial-gradient(1000px 600px at 20% 0%, rgba(124,58,237,.25), transparent 55%),
+    radial-gradient(900px 600px at 90% 20%, rgba(34,197,94,.18), transparent 60%),
+    linear-gradient(180deg, var(--bg0), var(--bg1));
+  color:var(--text);
+}
+
+.section{padding:72px 0;}
+
+.section-alt{
+  background:rgba(255,255,255,.02);
+  border-top:1px solid rgba(255,255,255,.06);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+
+.section-title{
+  font-weight:700;
+  letter-spacing:-.02em;
+  margin-bottom:.5rem;
+}
+
+.tracking{letter-spacing:.18em;font-size:.8rem;}
+
+.hero-section{padding:80px 0 64px;}
+
+.nav-glass{
+  background:rgba(9,12,25,.72);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.navbar .nav-link{color:rgba(232,236,255,.82);}
+.navbar .nav-link:hover{color:#fff;}
+.navbar .nav-link.active{color:#fff;font-weight:600;}
+
+.btn-brand{
+  background:linear-gradient(135deg, var(--brand0), #4f46e5);
+  border:0;
+  color:#fff;
+}
+
+.btn-brand:hover{filter:brightness(1.05);color:#fff;}
+
+.card-elevated{
+  background:var(--card);
+  border:1px solid var(--stroke);
+  box-shadow:0 20px 50px rgba(0,0,0,.35);
+}
+
+.icon-badge{
+  width:40px;height:40px;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(135deg, rgba(124,58,237,.35), rgba(79,70,229,.25));
+  border:1px solid rgba(255,255,255,.14);
+  font-weight:700;
+  color:#fff;
+}
+
+.badge-skill{
+  border:1px solid rgba(255,255,255,.14);
+  background:rgba(0,0,0,.25) !important;
+}
+
+.panel-soft{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.10);
+}
+
+.link-plain{
+  color:rgba(232,236,255,.9);
+  text-decoration:none;
+}
+
+.link-plain:hover{color:#fff;text-decoration:underline;}
+
+footer{border-top:1px solid rgba(255,255,255,.08);}
+
+@media (max-width: 991.98px){
+  .hero-section{padding:64px 0 40px;}
+  .section{padding:56px 0;}
+}
